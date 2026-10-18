@@ -26,39 +26,39 @@ KontribusiKu adalah aplikasi Laravel untuk mengelola proyek kelompok, tugas, buk
 
 1. Pastikan PHP, Composer, Node.js, npm, dan MySQL sudah tersedia.
 2. Salin file environment:
-   - copy .env.example .env
+    - copy .env.example .env
 3. Buat database MySQL jika belum ada:
-   - CREATE DATABASE laravel CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+    - CREATE DATABASE laravel CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 4. Pastikan konfigurasi database di .env sesuai:
-   - DB_CONNECTION=mysql
-   - DB_HOST=127.0.0.1
-   - DB_PORT=3306
-   - DB_DATABASE=laravel
-   - DB_USERNAME=root
-   - DB_PASSWORD=
+    - DB_CONNECTION=mysql
+    - DB_HOST=127.0.0.1
+    - DB_PORT=3306
+    - DB_DATABASE=-
+    - DB_USERNAME=-
+    - DB_PASSWORD=
 5. Jalankan perintah:
-   - composer install
-   - npm install
-   - php artisan key:generate
-   - php artisan migrate --seed
-   - npm run build
+    - composer install
+    - npm install
+    - php artisan key:generate
+    - php artisan migrate --seed
+    - npm run build
 6. Jalankan aplikasi:
-   - php artisan serve
-   - Akses http://127.0.0.1:8000
+    - php artisan serve
+    - Akses http://127.0.0.1:8000
 
 ## Kredensial demo
 
 Seeder menyediakan akun berikut:
 
 - Admin
-  - Email: admin@kontribusiku.test
-  - Password: password123
+    - Email: admin@kontribusiku.test
+    - Password: password123
 - Ketua Proyek
-  - Email: ketua@kontribusiku.test
-  - Password: password123
+    - Email: ketua@kontribusiku.test
+    - Password: password123
 - Anggota
-  - Email: analisis@kontribusiku.test
-  - Password: password123
+    - Email: analisis@kontribusiku.test
+    - Password: password123
 - Anggota lain tersedia dengan format yang serupa.
 
 ## Pengujian
@@ -90,7 +90,3 @@ php artisan test
 - File bukti disimpan di Laravel storage private.
 - Akses proyek dan tugas dibatasi oleh policy.
 - Tugas yang sudah disetujui perlu alasan pembukaan ulang sebelum status diubah.
-
-## Lisensi
-
-MIT
