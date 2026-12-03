@@ -1,8 +1,8 @@
-﻿# KontribusiKu
+﻿ KontribusiKu
 
 KontribusiKu adalah aplikasi Laravel untuk mengelola proyek kelompok, tugas, bukti kerja, review kolaboratif, dan laporan kontribusi anggota.
 
-## Teknologi yang digunakan
+ Teknologi yang digunakan
 
 - Laravel 10
 - PHP 8.1
@@ -11,7 +11,7 @@ KontribusiKu adalah aplikasi Laravel untuk mengelola proyek kelompok, tugas, buk
 - Vite
 - Breeze authentication
 
-## Fitur utama
+ Fitur utama
 
 - Autentikasi multi-role: administrator, ketua proyek, dan anggota
 - Manajemen proyek dan anggota proyek
@@ -22,7 +22,7 @@ KontribusiKu adalah aplikasi Laravel untuk mengelola proyek kelompok, tugas, buk
 - Laporan kontribusi berbasis data
 - Seeder demo proyek "Pengembangan Website Informasi Kampus"
 
-## Instalasi lokal
+ Instalasi lokal
 
 1. Pastikan PHP, Composer, Node.js, npm, dan MySQL sudah tersedia.
 2. Salin file environment:
@@ -46,7 +46,7 @@ KontribusiKu adalah aplikasi Laravel untuk mengelola proyek kelompok, tugas, buk
     - php artisan serve
     - Akses http://127.0.0.1:8000
 
-## Kredensial demo
+ Kredensial demo
 
 Seeder menyediakan akun berikut:
 
@@ -61,7 +61,7 @@ Seeder menyediakan akun berikut:
     - Password: password123
 - Anggota lain tersedia dengan format yang serupa.
 
-## Pengujian
+ Pengujian
 
 Pengujian memakai database MySQL terpisah bernama `kontribusiku_testing` agar test yang membersihkan tabel tidak menghapus data aplikasi. Buat database ini satu kali sebelum menjalankan test:
 
@@ -75,7 +75,7 @@ Lalu jalankan:
 php artisan test
 ```
 
-## Struktur fokus aplikasi
+ Struktur fokus aplikasi
 
 - app/Models: model Eloquent terkait proyek, tugas, bukti, review, dan aktivitas
 - app/Http/Controllers: dashboard, proyek, tugas, bukti, dan laporan
@@ -84,7 +84,7 @@ php artisan test
 - database/seeders: data demo
 - resources/views: tampilan Blade untuk dashboard, proyek, tugas, bukti, dan laporan
 
-## Catatan keamanan
+ Catatan keamanan
 
 - Semua operasi penting tetap divalidasi di backend.
 - File bukti disimpan di Laravel storage private.
